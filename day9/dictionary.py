@@ -1,13 +1,13 @@
 data_list =[
     {
-        "name": "John",
-        "email": "john@example.com",
+        "name": "Dipesh",
+        "email": "dipesh@gmail.com",
         "password": 1234
     }
 ]
-input_password = 1234
+input_password = int(input("Enter your password: "))
 for dictionary in data_list:
     if dictionary["password"] == input_password:
-        print("Access granted")
+        print("Login successful")
     else:
-        print("Access denied")
+        print("Incorrect password please try again")
